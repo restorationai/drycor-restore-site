@@ -85,3 +85,16 @@ You may also reply HELP to any text message for assistance.
 ## 7. Link to Privacy Policy
 
 For more information about how we collect, use, and share your information, including information collected through the Programs and the Website, please review our [Privacy Policy](/privacy/) (Section 8, "Privacy Policy").
+
+## SMS / Text Messaging Terms
+
+DRYCOR RESTORE runs the DRYCOR RESTORE TAMPA customer care text program for customers and people who ask us to contact them about our services. By providing your mobile number and opting in (for example, by checking the text consent box on our contact or estimate form, or by asking us on a call to text you), you agree to these terms.
+
+- **Program:** DRYCOR RESTORE TAMPA customer care texts about your request: confirmations, scheduling, appointment reminders, technician arrival times, job updates, and follow-up after the job. We do not send marketing texts to anyone who has not separately opted in to them.
+- **Message frequency:** Message frequency varies.
+- **Cost:** Msg and data rates may apply.
+- **Opting out and help:** Reply STOP to opt out, HELP for help. After STOP you will receive one final message confirming you have been unsubscribed, and no further texts will be sent unless you opt in again.
+- **Support:** call us at (813) 829-1091 or email team@drycor.com.
+- **Not a condition of purchase:** consent to receive text messages is not a condition of purchasing any goods or services from us.
+- **Carriers:** Carriers are not liable for delayed or undelivered messages.
+- **Privacy:** we never share or sell your mobile number or your text messaging opt-in data and consent with third parties or affiliates for marketing purposes. See our [Privacy Policy](/privacy/).

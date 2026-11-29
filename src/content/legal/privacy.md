@@ -109,6 +109,10 @@ If you opt in to receive text messages, we may send SMS/MMS messages related to:
 
 No mobile information will be shared with third parties or affiliates for marketing or promotional purposes. We do not sell, rent, or share your mobile phone number, text-message consent information, or opt-out status with third parties or affiliates for their own marketing or promotional purposes. We may share this information only with service providers that help us deliver text messages (such as messaging platforms, phone companies, and other vendors assisting with SMS delivery) or as required by law.
 
+## Mobile Information Sharing
+
+Mobile phone numbers and text message opt-in data are never shared with or sold to third parties or affiliates for marketing purposes. Text messaging originator opt-in data and consent will not be shared with any third parties. Message frequency varies.
+
 ## 8.5 Cookies, Interest-Based Advertising, and Your Choices
 
 ### 8.5.1 Managing Cookies
