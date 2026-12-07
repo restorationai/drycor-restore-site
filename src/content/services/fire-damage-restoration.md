@@ -1,8 +1,8 @@
 ---
 archetype: "service-landing"
-title: "Fire Damage Restoration in Thonotosassa, FL | DRYCOR RESTORE"
-h1: "24/7 Fire Damage Restoration in Thonotosassa & Tampa Bay"
-meta_description: "24/7 emergency fire damage restoration in Thonotosassa and across Tampa Bay. IICRC-certified, insurance billing accepted. Call (813) 829-1091."
+title: "24/7 Emergency Fire Damage Restoration in Tampa Bay | DRYCOR RESTORE"
+h1: "24/7 Emergency Fire Damage Restoration in Tampa Bay"
+meta_description: "24/7 emergency fire damage restoration in Tampa Bay and surrounding areas. IICRC-certified, insurance billing accepted. Call (813) 829-1091."
 primary_keyword: "fire damage restoration thonotosassa"
 secondary_keywords: ["fire cleanup", "fire and smoke restoration", "structural fire damage", "post-fire restoration", "fire damage repair"]
 search_intent: "local_emergency"
@@ -73,7 +73,7 @@ Dry-season fires, typically November through April in this part of Florida, tend
 
 ## Service area
 
-DRYCOR RESTORE is based in Thonotosassa, in the Tampa Bay area, and serves communities throughout Hillsborough County and the surrounding region, including [Tampa](/service-areas/tampa-fl/fire-damage-restoration/), [Brandon](/service-areas/brandon-fl/fire-damage-restoration/), Valrico, [Seffner](/service-areas/seffner-fl/fire-damage-restoration/), [Plant City](/service-areas/plant-city-fl/fire-damage-restoration/), Lutz, Land O' Lakes, and New Tampa. Dedicated service-area pages for each city link back to this page for the full technical detail on fire and smoke restoration.
+DRYCOR RESTORE is based in the Tampa Bay area and serves communities throughout Hillsborough County and the surrounding region, including [Tampa](/service-areas/tampa-fl/fire-damage-restoration/), [Brandon](/service-areas/brandon-fl/fire-damage-restoration/), Valrico, [Seffner](/service-areas/seffner-fl/fire-damage-restoration/), [Plant City](/service-areas/plant-city-fl/fire-damage-restoration/), Lutz, Land O' Lakes, and New Tampa. Dedicated service-area pages for each city link back to this page for the full technical detail on fire and smoke restoration.
 
 ---
 
