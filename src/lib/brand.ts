@@ -93,17 +93,17 @@ export const brand = {
   // GBP rating fields — synced from the live Google Business Profile by
   // scripts/sync_brand_reviews.py; never hand-edited (real ratings only).
   gbpRatingValue: "4.9",
-  gbpReviewCount: "57",
+  gbpReviewCount: "58",
   // Robert 2026-09-28: "hide the review count, keep the 5.0 rating and stars"
   // (client pin no-review-count-home). HomeProof + the homepage FAQ obey it.
   hideReviewCount: true as boolean,
   gbpReviews: [
+    { author: "Angela", rating: 5, text: "Mr. Robert provided great customer service", when: "December 2026" },
+    { author: "Linzi", rating: 5, text: "Robert and his staff are top notch to work with! Highly recommend them.", when: "December 2026" },
     { author: "Corey", rating: 5, text: "Great company to work with just follow the plan.", when: "November 2026" },
     { author: "Derek", rating: 5, text: "Great company to work with on all aspects. They were upfront on costs, met timeline for the repairs. Overall, great to deal with. Would definitely recommend.", when: "November 2026" },
     { author: "Cameron", rating: 5, text: "Charles is great and he genuinely cares about helping people put their homes and lives back together after a disaster. He takes pride in what he does, treats people with respect, and wants to make difficult situations easier for homeowners.", when: "October 2026" },
     { author: "Kevin", rating: 5, text: "Charles is a trusted partner when it comes to mitigation work.", when: "October 2026" },
-    { author: "Clark", rating: 5, text: "Charles Thompson and the team at Drycor of Tampa are the real deal. As a restoration company ourselves, we're picky about who we send people to, and Drycor is the only company in Tampa we trust. Their work is thorough, professional, and done right the first time, and Charles treats every customer…", when: "October 2026" },
-    { author: "Nelson", rating: 5, text: "Helpful and friendly staff. Would def use these guys again!!", when: "October 2026" },
   ] as { author: string; rating: number; text: string; when: string }[],
   tagline: "24/7 restoration services across Tampa Bay, FL.",
   // Rob 2026-09-15: replaces "we work with all insurance carriers" (no carrier logos/names)
