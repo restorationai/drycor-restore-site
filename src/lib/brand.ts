@@ -93,17 +93,17 @@ export const brand = {
   // GBP rating fields — synced from the live Google Business Profile by
   // scripts/sync_brand_reviews.py; never hand-edited (real ratings only).
   gbpRatingValue: "4.9",
-  gbpReviewCount: "58",
+  gbpReviewCount: "64",
   // Robert 2026-09-28: "hide the review count, keep the 5.0 rating and stars"
   // (client pin no-review-count-home). HomeProof + the homepage FAQ obey it.
   hideReviewCount: true as boolean,
   gbpReviews: [
-    { author: "Angela", rating: 5, text: "Mr. Robert provided great customer service", when: "December 2026" },
-    { author: "Linzi", rating: 5, text: "Robert and his staff are top notch to work with! Highly recommend them.", when: "December 2026" },
-    { author: "Corey", rating: 5, text: "Great company to work with just follow the plan.", when: "November 2026" },
-    { author: "Derek", rating: 5, text: "Great company to work with on all aspects. They were upfront on costs, met timeline for the repairs. Overall, great to deal with. Would definitely recommend.", when: "November 2026" },
-    { author: "Cameron", rating: 5, text: "Charles is great and he genuinely cares about helping people put their homes and lives back together after a disaster. He takes pride in what he does, treats people with respect, and wants to make difficult situations easier for homeowners.", when: "October 2026" },
-    { author: "Kevin", rating: 5, text: "Charles is a trusted partner when it comes to mitigation work.", when: "October 2026" },
+    { author: "Jennifer", rating: 5, text: "We recommend this Central Florida water restoration service to anyone who has weathered the storm. Being Floridians, we like to think our home ready to endure anything mother nature could throw at us. Unfortunately, all the prep work and planning did not suffice to the rising tide during the last…", when: "December 2026" },
+    { author: "Tiger", rating: 5, text: "I had the pleasure of meeting Charles when our home experienced water damage. He was incredibly informative about what to expect and made sure we were taken care of throughout the process. He even knew who our insurance agent was, which gave us peace of mind and helped everything move along…", when: "December 2026" },
+    { author: "Adrian", rating: 5, text: "Absolutely fantastic service. Of course the star of it all was Thea. Who I would like to personally thank for her dedication and astute mindfulness to spot the angles we missed. Five Stars, haha it should be Ten Stars. Everyone will know that this company is worth every dime spent.", when: "December 2026" },
+    { author: "Sketchbook", rating: 5, text: "Charles is dependable and trustworthy. I've done business with him for several years he is always a pleasure.", when: "December 2026" },
+    { author: "Donald", rating: 5, text: "After the fire i expected a long drawn out process . The smoke and black soot damage was pretty bad. However, my wife found DryCor Restore who specializes in fire and smoke remediation. Robert responded right away; so I was already satisfied because of the quick response; but that was only the…", when: "December 2026" },
+    { author: "Lynn", rating: 5, text: "Working with DryCor Restore for my fire and smoke remediation has been a true blessing. I was absolutely overwhelmed when I saw the damage caused by the fire and the awful smell and black soot that remained after the fire was out. The management of DryCor Restore responded to my original plea for…", when: "December 2026" },
   ] as { author: string; rating: number; text: string; when: string }[],
   tagline: "24/7 restoration services across Tampa Bay, FL.",
   // Rob 2026-09-15: replaces "we work with all insurance carriers" (no carrier logos/names)
