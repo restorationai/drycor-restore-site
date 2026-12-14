@@ -1,6 +1,7 @@
 ---
 // src/components/ui/Hero.astro
 import { brand } from "~/lib/brand";
+import { freeEstimatesOff } from "~/lib/brandStory";
 import { heroCtaLabel } from "~/lib/availability";
 import { srcsetFor } from "~/lib/images";
 import { Phone } from "@lucide/astro";
@@ -8,11 +9,14 @@ import { Phone } from "@lucide/astro";
 interface Props {
   title: string;
   subtitle?: string;
+  tagline?: string;
   isSensitive?: boolean;
   backgroundImage?: string;
 }
 
-const { title, subtitle, isSensitive = false, backgroundImage } = Astro.props;
+const { title, subtitle: subtitleProp, tagline, isSensitive = false, backgroundImage } = Astro.props;
+// the approved brand-story tagline (homepage only) takes the subtitle's place
+const subtitle = tagline || subtitleProp;
 // Optional brand-level trust subheadline (e.g. insurance preferred-vendor
 // status). Renders only when brand.insuranceTrustLine is set.
 const trustLine = (brand as any).insuranceTrustLine as string | undefined;
@@ -80,7 +84,7 @@ const ctaFg = isSensitive ? "text-white" : "text-cta-fg";
           href="/contact/"
           class="inline-flex items-center justify-center rounded-xl px-8 py-4 font-black text-lg uppercase tracking-wide border-2 border-cta text-dark bg-white/90 hover:bg-white shadow-lg transition-transform hover:-translate-y-1"
         >
-          Get a Free Estimate
+          {freeEstimatesOff ? "Get an Estimate" : "Get a Free Estimate"}
         </a>
       </div>
     </div>

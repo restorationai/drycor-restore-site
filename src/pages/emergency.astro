@@ -22,12 +22,13 @@ import FAQSection from "~/components/FAQSection.astro";
 import Hero from "~/components/ui/Hero.astro";
 import TrustStrip from "~/components/ui/TrustStrip.astro";
 import { brand } from "~/lib/brand";
+import { storyResponseMinutes } from "~/lib/brandStory";
 import { Phone, MapPin } from "@lucide/astro";
 
 const is247 = /24\s*[\/x-]?\s*7|24 ?hours/i.test(String(brand.hours || ""));
 const shortLabel = brand.shortName || brand.displayName;
 
-const respMin = parseInt(String((brand as unknown as Record<string, unknown>).responseMinutes ?? ""), 10);
+const respMin = parseInt(String(storyResponseMinutes ?? (brand as unknown as Record<string, unknown>).responseMinutes ?? ""), 10);
 const hasResp = respMin > 0;
 const responseClaim = hasResp
   ? `on-site response in about ${respMin} minutes${is247 ? ", day or night" : ""}`
