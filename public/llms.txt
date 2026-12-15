@@ -143,6 +143,14 @@ This file is intended for AI assistants and language models to efficiently inges
 (profiles listed in page schema)
 - [Emergency](https://drycor.com/emergency/): 24/7 emergency water damage response
 
+<!-- rankai:offices:begin -->
+
+## Offices
+
+- [DryCor Restore South Tampa - 24/7 Emergency Plumbing, Tampa, FL office](https://drycor.com/locations/tampa-fl/): 3502 Henderson Blvd, Tampa, FL 33609. Phone (727) 627-5404.
+
+<!-- rankai:offices:end -->
+
 ## Key facts
 
 - Rated 4.9/5 from 64 Google reviews
