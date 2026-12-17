@@ -27,6 +27,8 @@
 // AggregateRating schema is NOT emitted here: schema.ts already embeds it in
 // the homepage LocalBusiness block when both GBP fields are present.
 import { brand } from "~/lib/brand";
+import BrandStoryWhy from "~/components/ui/BrandStoryWhy.astro";
+import { hasWhy } from "~/lib/brandStory";
 import { Star, Phone } from "@lucide/astro";
 
 const TOP_RATED_MIN_RATING = 4.5;
@@ -92,7 +94,7 @@ const lead = topRated
     ? `${city} homeowners rate ${name} ${rating} out of 5 stars${showCount ? ` across ${count} Google reviews` : " on Google"}.`
     : `Here is what ${name} brings to every ${trade} job in ${city}.`;
 
-const show = Boolean(city && name) && (hasRating || reviews.length > 0);
+const show = Boolean(city && name) && (hasRating || reviews.length > 0 || hasWhy);
 const short = str(brand.shortName);
 // the full name if short enough, else the short name, else "us"; the inline
 // script under the headline shrinks it until it sits on two lines at most
@@ -103,6 +105,7 @@ const headName = fits(name) ? name : short && fits(short) ? short : "us";
 // Awards moved OUT of this section (Santino 11-01): they have their own
 // section right after it (HomeAwards.astro), never between the rating
 // line and the review cards.
+import ReadMore from "~/components/ui/ReadMore.astro";
 ---
 
 {show && (
@@ -110,7 +113,9 @@ const headName = fits(name) ? name : short && fits(short) ? short : "us";
     <div class="container-wide">
       <div class="max-w-4xl mx-auto text-center">
         <div class="eyebrow">Proof, not promises</div>
-        <h2 id="home-proof-heading" class="text-base min-[360px]:text-xl sm:text-3xl md:text-4xl text-balance font-black uppercase tracking-tighter text-white mb-4">
+        {/* Phones (Santino 12-14, Phase 4): ~28% larger and allowed to wrap
+            (the two-line fit below runs from 640px up only). */}
+        <h2 id="home-proof-heading" class="text-[1.28rem] min-[360px]:text-[1.6rem] max-sm:leading-[1.15] sm:text-3xl md:text-4xl text-balance font-black uppercase tracking-tighter text-white mb-4">
           Why {city} homeowners choose {headName}
         </h2>
         <script is:inline>
@@ -119,6 +124,7 @@ const headName = fits(name) ? name : short && fits(short) ? short : "us";
             if (!h) return;
             const fit = () => {
               h.style.fontSize = ""; h.style.lineHeight = "";
+              if (innerWidth < 640) return;   // phones: full size, wraps freely
               let fs = parseFloat(getComputedStyle(h).fontSize);
               h.style.lineHeight = "1.15";
               for (let i = 0; i < 24 && fs > 14 && h.getBoundingClientRect().height > fs * 1.15 * 2.3; i++) {
@@ -143,6 +149,9 @@ const headName = fits(name) ? name : short && fits(short) ? short : "us";
         )}
       </div>
 
+      <ReadMore>
+      <BrandStoryWhy />
+
       {reviews.length > 0 && (
         <div class="grid gap-6 md:grid-cols-3 max-w-6xl mx-auto mt-10">
           {reviews.map((r) => (
@@ -158,6 +167,7 @@ const headName = fits(name) ? name : short && fits(short) ? short : "us";
           ))}
         </div>
       )}
+      </ReadMore>
 
       <div class="text-center mt-12">
         <a href={`tel:${brand.phoneRaw}`}
