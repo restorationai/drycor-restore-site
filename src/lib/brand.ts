@@ -93,7 +93,7 @@ export const brand = {
   // GBP rating fields — synced from the live Google Business Profile by
   // scripts/sync_brand_reviews.py; never hand-edited (real ratings only).
   gbpRatingValue: "4.9",
-  gbpReviewCount: "68",
+  gbpReviewCount: "69",
   // Robert 2026-09-28: "hide the review count, keep the 5.0 rating and stars"
   // (client pin no-review-count-home). HomeProof + the homepage FAQ obey it.
   hideReviewCount: true as boolean,
@@ -102,8 +102,8 @@ export const brand = {
     { author: "Jason", rating: 5, text: "Very professional and courteous, I highly recommend", when: "December 2026" },
     { author: "Tina", rating: 5, text: "I had an excellent experience with this company! From start to finish, they were reliable, honest, professional, and incredibly quick to respond and get the job done. It’s refreshing to work with a company that genuinely cares about its customers, follows through on its promises, and makes a…", when: "December 2026" },
     { author: "Julianne", rating: 5, text: "Charles is the best! The process was quick, efficient, and complete! Thanks guys, happy to be back to normal! 😁", when: "December 2026" },
-    { author: "Chris", rating: 5, text: "What can I say? Robert and the team are very detailed and communicative, the amount of information covered for the project in the home, We are very grateful that DryCor showed up! 5 STAR service through and through! Grateful…", when: "December 2026" },
     { author: "Jennifer", rating: 5, text: "We recommend this Central Florida water restoration service to anyone who has weathered the storm. Being Floridians, we like to think our home ready to endure anything mother nature could throw at us. Unfortunately, all the prep work and planning did not suffice to the rising tide during the last…", when: "December 2026" },
+    { author: "Adrian", rating: 5, text: "Absolutely fantastic service. Of course the star of it all was Thea. Who I would like to personally thank for her dedication and astute mindfulness to spot the angles we missed. Five Stars, haha it should be Ten Stars. Everyone will know that this company is worth every dime spent.", when: "December 2026" },
   ] as { author: string; rating: number; text: string; when: string }[],
   tagline: "24/7 restoration services across Tampa Bay, FL.",
   // Rob 2026-09-15: replaces "we work with all insurance carriers" (no carrier logos/names)
