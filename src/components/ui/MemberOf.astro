@@ -1,0 +1,20 @@
+---
+// MEMBER OF (Santino approved the "What makes you stand out" section 12-14; AI Search's spec): the
+// client's approved memberships (brand story kind=membership; the approver passed each link: it resolves
+// and names the business), as one small line of names, each linking to its member-directory page. No
+// logos. NEVER inside the credentials line (Santino, November: the Chamber is not a credential).
+// Renders nothing when the store has none.
+import { memberships } from "~/lib/brandStory";
+interface Props { class?: string; variant?: "about" | "strip" }
+const { class: cls = "", variant = "about" } = Astro.props;
+const link = "underline decoration-dotted underline-offset-4 hover:opacity-80";
+const sep = (n: number) => (n === 0 ? "" : n === memberships.length - 1 ? " and " : ", ");
+---
+{memberships.length > 0 && (
+  <p data-rankai="member-of" class={`not-prose m-0 text-sm leading-snug ${variant === "strip" ? "font-bold tracking-wide opacity-90" : "font-semibold opacity-80"} ${cls}`}>
+    Member of{" "}
+    {memberships.map((m, n) => (
+      <>{sep(n)}<a href={m.url} target="_blank" rel="noopener" class={link}>{m.text}</a></>
+    ))}.
+  </p>
+)}

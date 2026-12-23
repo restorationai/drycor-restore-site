@@ -1,15 +1,19 @@
 ---
 import { brand } from "~/lib/brand";
 import CredentialsLine from "~/components/ui/CredentialsLine.astro";
+import MemberOf from "~/components/ui/MemberOf.astro";
 import BrandStoryCommunity from "~/components/ui/BrandStoryCommunity.astro";
-import { srcsetFor } from "~/lib/images";
+import { srcsetFor, imgV } from "~/lib/images";
+import ReadMore from "~/components/ui/ReadMore.astro";
 
 interface Props {
   imageSrc?: string;
   imageAlt?: string;
 }
 
-const { imageSrc = brand.logoUrl, imageAlt = `${brand.displayName} Logo` } = Astro.props;
+const { imageSrc: rawSrc = brand.logoUrl, imageAlt = `${brand.displayName} Logo` } = Astro.props;
+// a swapped photo carries ?v=<approval date> (image-versions.json, 12-14)
+const imageSrc = rawSrc === brand.logoUrl ? rawSrc : imgV(rawSrc);
 
 // Determine if it's the logo or a photo based on URL or path. Assuming if it's not the logo it's a photo.
 const isLogo = imageSrc === brand.logoUrl;
@@ -27,11 +31,14 @@ const img = srcsetFor(isLogo ? "" : imageSrc);
           <div class="flex-grow h-px bg-white/30"></div>
         </div>
         
+        <ReadMore>
         <div class="prose-body text-xl opacity-90 leading-relaxed mb-10 font-medium">
           <slot />
         </div>
         <CredentialsLine award class="-mt-6 mb-10" />
         <BrandStoryCommunity class="-mt-6 mb-10" />
+        <MemberOf class="-mt-6 mb-10" />
+        </ReadMore>
       </div>
 
       <div class="relative flex justify-center items-center">

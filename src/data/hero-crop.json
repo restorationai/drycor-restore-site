@@ -1,0 +1,23 @@
+{
+  "src": "/images/hero-bg.webp",
+  "phone": "/images/hero-bg-phone.webp",
+  "v": "20261221",
+  "hero_sha": "3d67025da30e11a4a6132987ae334a595a56ecb4fb895c0d57b2b004e4ecef42",
+  "subject": "DryCor Restore box truck with logo",
+  "box": [
+    0.1708,
+    0.31,
+    0.8292,
+    0.7
+  ],
+  "fits": true,
+  "whole": true,
+  "aspect": 1.35,
+  "rect": [
+    421,
+    0,
+    1939,
+    1125
+  ],
+  "keep_top": 0.8
+}
