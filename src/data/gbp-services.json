@@ -1,5 +1,6 @@
 {
   "basement-flooding-cleanup": [
+    "Basement Dehumidification",
     "Flooded Basement Cleanup"
   ],
   "burst-pipe-repair": [
@@ -68,6 +69,7 @@
     "Crawl Space Mold Removal",
     "Emergency Mold Removal",
     "HEPA Air Filtration",
+    "HEPA Vacuuming",
     "Mold Cleaning",
     "Mold Cleaning & Treatment",
     "Mold Containment",
@@ -96,9 +98,12 @@
     "Toilet Leak & Overflow Cleanup"
   ],
   "smoke-damage-restoration": [
+    "Cigarette Smoke Odor Removal",
     "Odor Removal",
+    "Pet Odor Removal",
     "Smoke Damage Cleanup",
     "Smoke Odor Removal",
+    "Soot Cleaning",
     "Soot Removal",
     "Soot Removal & Cleaning"
   ],
